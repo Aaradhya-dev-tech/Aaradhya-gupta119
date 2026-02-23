@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aaradhya Kumari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <img src="https:                                                  
+            <h1>Aaradhya Kumari</h1>
+            <p>Student | Aspiring IAS Officer</p>
+        </div>
+        <div class="info">
+            <h2>About Me</h2>
+            <p>Hello, I'm Aaradhya Kumari, a student with a passion for learning and a goal to become an IAS officer.</p>
+            <h2>Hobbies & Interests</h2>
+            <ul>
+                <li>Reading</li>
+                <li>Traveling</li>
+                <li>Learning new languages</li>
+            </ul>
+            <h2>Achievements</h2>
+            <ul>
+                <li>School Topper in Class 10</li>
+                <li>Winner of District-level Debate Competition</li>
+            </ul>
+            <h2>Goals</h2>
+            <p>To become an IAS officer and serve the nation.</p>
